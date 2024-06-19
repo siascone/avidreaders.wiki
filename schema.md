@@ -19,7 +19,7 @@
 - index on `session_token, unique: true
 - `has_many :books`
 - `has_many :reviews`
-- `has_many :raitings`
+- `has_one :list`
 
 ## `books`
 
@@ -71,11 +71,35 @@
 - `belongs_to :reader`
 
 ## `reviews`
-- coming soon...
 
-## `raitings`
-- coming soon...
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | bigint    | not null, primary key          |
+| `user_id`     | bigint    | not null, indexed, foreign key |
+| `book_id`     | bigint    | not null, indexed, foreign key |
+| `rating`      | int       | not null                       |
+| `description` | text      | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
-## `lists`
-- coming soon...
+- `user_id` references `users`
+- `book_id` references `books`
+- index on `[:book_id, :user_id], unique: true`
+- `belongs_to :user`
+- `belongs_to :book`
+
+## `user_book_list`
+
+| column name  | data type | details                                |
+|--------------|-----------|----------------------------------------|
+| `id`         | bigint    | not null, primary key                  |
+| `user_id`    | bigint    | not null, indexed, unique, foreign key |
+| `book_ids`   | array     |                                        |
+| `status`     | string    | not null                               |
+| `created_at` | datetime  | not null                               |
+| `updated_at` | datetime  | not null                               |
+
+- index on `user_id, unique: true`
+- `belongs_to :user`
+
 

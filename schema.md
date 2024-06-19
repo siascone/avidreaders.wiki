@@ -61,6 +61,7 @@
 | `id`         | bigint    | not null, primary key          |
 | `user_id`    | bigint    | not null, indexed, foreign key |
 | `book_id`    | bigint    | not null, indexed, foreign key |
+| `status`     | string    | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
@@ -87,19 +88,5 @@
 - index on `[:book_id, :user_id], unique: true`
 - `belongs_to :user`
 - `belongs_to :book`
-
-## `user_book_list`
-
-| column name  | data type | details                                |
-|--------------|-----------|----------------------------------------|
-| `id`         | bigint    | not null, primary key                  |
-| `user_id`    | bigint    | not null, indexed, unique, foreign key |
-| `book_ids`   | array     |                                        |
-| `status`     | string    | not null                               |
-| `created_at` | datetime  | not null                               |
-| `updated_at` | datetime  | not null                               |
-
-- index on `user_id, unique: true`
-- `belongs_to :user`
 
 

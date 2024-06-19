@@ -23,6 +23,9 @@ avidReaders, a goodreads clone, is a social media application that allows users 
     - Read
     - Currently Reading
     - Want to Read
-## 8. Search
+## 8. User Profile
+  - Users can review the associated information of a fellow reader (i.e. book lists, reviews, ratings etc.)
+  - Logged in users can edit their basic user information
+## 9. Search
   - Users can search the avidReaders database based on Title, Author and/or Genere
-## 9. Production README
+## 10. Production README

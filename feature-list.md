@@ -12,10 +12,10 @@ avidReaders, a goodreads clone, is a social media application that allows users 
   - Users can discover related books in series and explore books based on genere
 ## 4. Authors
   - Users can review details about a book's author(s)
-## 5. Raitings and Reviews
-  - Logged in users can write raitings and reviews of books
-  - Logged in users can edit and/or remove thier raitings and reviews
-  - Users can read the raitings and reviews of other users
+## 5. Reviews
+  - Logged in users can write reviews of and rate books
+  - Logged in users can edit and/or remove thier reviews and ratings
+  - Users can read the reviews and ratings of other users
 ## 6. MyBooks Dashboard
   - Users can view an index of the books they have read, are currently reading and want to read
 ## 7. Lists

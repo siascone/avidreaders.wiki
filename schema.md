@@ -23,7 +23,39 @@
 
 `books`
 
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | bigint    | not null, primary key |
+| `title`      | string    | not null, indexed     |
+| `subtitle`   | string    | not null              |
+| `author`     | string    | not null              |
+| `summary`    | string    | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
+- index on `title`
+- `belongs_to :author`
+- `has_many :readers`
+- `has_many :reviews`
+- `has_many :raitings`
+
 `authors`
+
+`readers_books`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | bigint    | not null, primary key          |
+| `user_id`    | bigint    | not null, indexed, foreign key |
+| `book_id`    | bigint    | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+- `user_id` references `users`
+- `book_id` references `books`
+- index on `[:book_id, :user_id], unique: ture`
+- `belongs_to :book`
+- `belongs_to :reader`
 
 `reviews`
 

@@ -3,7 +3,7 @@ Welcome to the avidReaders wiki!
 # avidReaders Design Documents
 
 - [Feature List](feature-list)
-- [Schema]()
-- [Sample State]()
-- [Backend Routes]()
-- [Frontend Routes and Components]()
+- [Schema](schema)
+- [Backend Routes](backend-routes)
+- Sample State (coming soon...)
+- Frontend Routes and Components (coming soon...)

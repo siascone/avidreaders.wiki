@@ -21,7 +21,7 @@
 - `has_many :reviews`
 - `has_many :raitings`
 
-`books`
+## `books`
 
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
@@ -39,9 +39,22 @@
 - `has_many :reviews`
 - `has_many :raitings`
 
-`authors`
+## `authors`
 
-`readers_books`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | bigint    | not null, primary key |
+| `first_name` | string    | not null, indexed     |
+| `last_name`  | string    | not null, indexed     |
+| `bio`        | text      | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
+- index on `first_name`
+- index on `last_name`
+- `has_many :books`
+
+## `readers_books`
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -57,10 +70,12 @@
 - `belongs_to :book`
 - `belongs_to :reader`
 
-`reviews`
+## `reviews`
+- coming soon...
 
-`raitings`
+## `raitings`
+- coming soon...
 
-`lists`
+## `lists`
+- coming soon...
 
-`
